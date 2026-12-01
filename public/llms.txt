@@ -1,3 +1,7 @@
 # Brandon's Robotics Website
 
 > This is my cool site
+
+## Posts
+
+- [First Post!!!](http://localhost:1313/first_post/index.md)

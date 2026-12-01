@@ -19,7 +19,7 @@ copyright = ""
 # whether to use robots.txt
 enableRobotsTXT = true
 # whether to use git commit log
-enableGitInfo = false
+enableGitInfo = true
 # whether to use emoji code
 enableEmoji = true
 
@@ -78,7 +78,7 @@ enableEmoji = true
 
 # Author config
   [params.author]
-    name = "xxxx"
+    name = "Brandon Dong"
     email = ""
     link = ""
     #  author avatar shown in the post meta instead of the user icon (path under "static/" or "assets/", or URL)
@@ -222,9 +222,9 @@ enableEmoji = true
 
   # Social config about the author
   [params.social]
-    GitHub = ""
-    Linkedin = ""
-    X = "" # 
+    GitHub = "https://github.com/Brandon108-Maker"
+    #Linkedin = ""
+    #X = "" # 
     Twitter = "" # 
     Instagram = ""
     Facebook = ""
@@ -399,8 +399,8 @@ enableEmoji = true
       api = "https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r"
     #  social share links in post page
     [params.page.share]
-      enable = true
-      X = true # 
+      enable = false
+      X = false # 
       Twitter = false # 
       Threads = true # 
       Facebook = true

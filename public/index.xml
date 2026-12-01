@@ -3,7 +3,17 @@
         <title>Brandon&#39;s Robotics Website</title>
         <link>http://localhost:1313/</link>
         <description>This is my cool site</description>
-        <generator>Hugo -- gohugo.io</generator><language>en</language>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 14:10:04 -0500</lastBuildDate>
             <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-        </channel>
+        <item>
+    <title>First Post!!!</title>
+    <link>http://localhost:1313/first_post/</link>
+    <pubDate>Mon, 30 Nov 2026 14:10:04 -0500</pubDate>
+    <author>Brandon Dong</author>
+    <guid>http://localhost:1313/first_post/</guid>
+    <description><![CDATA[<p>Hello is this thing on?
+My name is Brandon Dong!
+</p>]]></description>
+</item>
+</channel>
 </rss>

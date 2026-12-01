@@ -222,11 +222,11 @@ enableEmoji = true
 
   # Social config about the author
   [params.social]
-    GitHub = "https://github.com/Brandon108-Maker"
+    GitHub = "Brandon108-Maker"
     #Linkedin = ""
     #X = "" # 
     Twitter = "" # 
-    Instagram = "https://www.instagram.com/brandondong108/"
+    Instagram = "brandondong108"
     Facebook = ""
     Telegram = ""
     Medium = ""

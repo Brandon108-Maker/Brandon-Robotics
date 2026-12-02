@@ -222,7 +222,7 @@ enableEmoji = true
 
   # Social config about the author
   [params.social]
-    GitHub = "Brandon108-Maker"
+    GitHub = ""
     #Linkedin = ""
     #X = "" # 
     Twitter = "" # 

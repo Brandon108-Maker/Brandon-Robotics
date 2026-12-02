@@ -58,6 +58,14 @@ enableEmoji = true
     name = "Categories"
     url = "/categories/"
     title = ""
+    [[menu.main]]
+    weight = 3
+    identifier = "Resume"
+    pre = ""
+    post = ""
+    name = "Resume"
+    url = "content/resume/"
+    title = ""
 
 [params]
   # site default theme ["auto", "light", "dark"]

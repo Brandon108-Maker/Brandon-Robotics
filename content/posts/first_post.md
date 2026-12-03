@@ -3,7 +3,7 @@ date = '2026-11-30T14:10:04-05:00'
 draft = false
 title = 'First Post!!! (Including a guide for Hugo!)'
 +++
-Hello is this thing on?
+###### Hello is this thing on?
 
 # Who am I?
 
@@ -11,9 +11,10 @@ My name is Brandon Dong!
 
 So far this is my first post.
  
-I have strated work on this website, its made with Hugo.
-Hugo is a website making software that uses markdown. I was able to set up Hugo by going through the guides and getting help from the upperclassmen.
-
+I have started work on this website, its made with Hugo.
+Thoughout this week, I spent my time making a website and making a guide for Hugo.
+I had lots of help from the upperclassmen as they are the few people who know how to use Hugo.
+Located underneath this paragraph is a guide made to help you use hugo.
 
 
 
@@ -72,3 +73,76 @@ hugo server
 If done correctly, you should see this as your result (please note that the avatar is not working due to the static file not existing.):
 ![Example](/img/Week-One/WebsiteExample.png)
  ## Creating your first post!
+ Now, you've got your theme, time to actually make a post.
+
+ First, open your terminal and type this command:
+ ```text
+hugo new content content/posts/WeekOne.md
+```
+This command will make a new .md file located inside the posts folder.
+
+Now, open up the WeekOne.md file, if done correctly it should look like this:
+
+![PostFile](/img/Week-One/PostMDFile.png)
+
+**VERY IMPORTANT, PLEASE MAKE SURE THAT "draft = false" IN ORDER FOR YOUR POST TO SHOW UP**
+
+## Markdown Language
+
+Your posts uses a language called Markdown.
+
+Markdown is a fairly simple langauge to use.
+
+Here's a cheat sheet:
+[Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+
+## Writing in your first post
+
+Posts are serious, keep any tomfoolery out of your posts as this website will be used as your history of being inside the MVTHS Engineering and Robotics shop. In order to see if your post is up to standards, use the [Weekly Blog Rubric](https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vTB6FtVFF_ur72z9hOrGcYqnYliwvzPD_YvaukFXGfNQAgcsM_INk_ONTtEK3PopCuJkcqlAkwiyxdT/pubhtml).
+
+Now, return to your .md file you made and start typing away, 
+markdown is compatible with plaintext allowing you to type to your heart's content 
+
+(or until you meet the 10 points on your blog post rubric ).
+
+Here's an example post:
+
+![PostFile](/img/Week-One/ExampleCode.png)
+![PostFile](/img/Week-One/ExampleTextWeb.png)
+
+## Bringing your site online (Vercel)
+
+You have a website, but its stuck in your computer and not outside into the web. [Vercel](https://vercel.com/) is a free hosting site that can allow you to bring your site into the world wide web.
+
+First, make a new github repository. 
+
+Then paste this command replacing "siteurl" with your github repository link.
+
+```text
+echo "# ExampleSite" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin siteurl
+git push -u origin main
+```
+
+Then after or if you are updating the site, paste this:
+```text
+git add .
+git commit -m "updated"
+git push origin main
+```
+
+Then, make a vercel account. I'd recommend to use your personal account as your medford.k12.ma.us account is limited and will get deleted after your senior year.
+Make your team name anything you want, then link your github by clicking the button. Choose your repository and import it. Now click deploy. 
+
+If done correctly, your website should be working and have it's own URL.
+
+![PostFile](/img/Week-One/VercelExample.png)
+
+If you would like to change the URL, Go to the domains tab and click the 3 dots then edit.
+
+CONGRATS!!! You made a hugo website. Here is the link to the example site made with this guide:
+[Example Site](https://mvths-hugo-examplesite.vercel.app/)

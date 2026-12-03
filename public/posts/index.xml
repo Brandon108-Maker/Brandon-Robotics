@@ -4,19 +4,19 @@
         <link>http://localhost:1313/posts/</link>
         <description>All Posts | Brandon&#39;s Robotics Website</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 14:10:04 -0500</lastBuildDate><atom:link href="http://localhost:1313/posts/" rel="self" type="application/rss+xml" /><item>
-    <title>First Post!!!</title>
+    <title>First Post!!! (Including a guide for Hugo!)</title>
     <link>http://localhost:1313/first_post/</link>
     <pubDate>Mon, 30 Nov 2026 14:10:04 -0500</pubDate>
     <author>Brandon Dong</author>
     <guid>http://localhost:1313/first_post/</guid>
-    <description><![CDATA[<p>Hello is this thing on?</p>
+    <description><![CDATA[<h6 id="hello-is-this-thing-on">Hello is this thing on?</h6>
 <h1 id="who-am-i">Who am I?</h1>
 <p>My name is Brandon Dong!</p>
 <p>So far this is my first post.</p>
-<p>I have strated work on this website, its made with Hugo.
-Hugo is a website making software that uses markdown. I was able to set up Hugo by going through the guides and getting help from the upperclassmen</p>
-<h2 id="getting-started-with-hugo">Getting Started with Hugo</h2>
-<p>Here&rsquo;s the link to get started with Hugo! <a href="https://gohugo.io/getting-started/quick-start/" target="_blank" rel="noopener noreferrer ">Hugo Download</a></p>]]></description>
+<p>I have started work on this website, its made with Hugo.
+Thoughout this week, I spent my time making a website and making a guide for Hugo.
+I had lots of help from the upperclassmen as they are the few people who know how to use Hugo.
+Located underneath this paragraph is a guide made to help you use hugo.</p>]]></description>
 </item>
 </channel>
 </rss>

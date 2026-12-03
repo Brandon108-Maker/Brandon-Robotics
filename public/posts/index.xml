@@ -10,12 +10,13 @@
     <author>Brandon Dong</author>
     <guid>http://localhost:1313/first_post/</guid>
     <description><![CDATA[<p>Hello is this thing on?</p>
+<h1 id="who-am-i">Who am I?</h1>
 <p>My name is Brandon Dong!</p>
 <p>So far this is my first post.</p>
 <p>I have strated work on this website, its made with Hugo.
 Hugo is a website making software that uses markdown. I was able to set up Hugo by going through the guides and getting help from the upperclassmen</p>
-<p>Here&rsquo;s the link to get started with Hugo! <a href="https://gohugo.io/getting-started/quick-start/" target="_blank" rel="noopener noreferrer ">Hugo Download</a></p>
-<h1 id="test"></h1>]]></description>
+<h2 id="getting-started-with-hugo">Getting Started with Hugo</h2>
+<p>Here&rsquo;s the link to get started with Hugo! <a href="https://gohugo.io/getting-started/quick-start/" target="_blank" rel="noopener noreferrer ">Hugo Download</a></p>]]></description>
 </item>
 </channel>
 </rss>

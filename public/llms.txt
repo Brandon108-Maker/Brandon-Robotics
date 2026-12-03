@@ -4,4 +4,4 @@
 
 ## Posts
 
-- [First Post!!!](http://localhost:1313/first_post/index.md)
+- [First Post!!! (Including a guide for Hugo!)](http://localhost:1313/first_post/index.md)

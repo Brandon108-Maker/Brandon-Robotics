@@ -6,7 +6,7 @@
         <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 14:10:04 -0500</lastBuildDate>
             <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
         <item>
-    <title>First Post!!!</title>
+    <title>First Post!!! (Including a guide for Hugo!)</title>
     <link>http://localhost:1313/first_post/</link>
     <pubDate>Mon, 30 Nov 2026 14:10:04 -0500</pubDate>
     <author>Brandon Dong</author>
@@ -16,7 +16,7 @@
 <p>My name is Brandon Dong!</p>
 <p>So far this is my first post.</p>
 <p>I have strated work on this website, its made with Hugo.
-Hugo is a website making software that uses markdown. I was able to set up Hugo by going through the guides and getting help from the upperclassmen</p>
+Hugo is a website making software that uses markdown. I was able to set up Hugo by going through the guides and getting help from the upperclassmen.</p>
 <h2 id="getting-started-with-hugo">Getting Started with Hugo</h2>
 <p>Here&rsquo;s the link to get started with Hugo! <a href="https://gohugo.io/getting-started/quick-start/" target="_blank" rel="noopener noreferrer ">Hugo Download</a></p>]]></description>
 </item>

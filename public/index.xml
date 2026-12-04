@@ -3,7 +3,7 @@
         <title>Brandon&#39;s Robotics Website</title>
         <link>http://localhost:1313/</link>
         <description>This is my cool site</description>
-        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 14:10:04 -0500</lastBuildDate>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 13:35:15 -0500</lastBuildDate>
             <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
         <item>
     <title>First Post!!! (Including a guide for Hugo!)</title>
@@ -11,14 +11,9 @@
     <pubDate>Mon, 30 Nov 2026 14:10:04 -0500</pubDate>
     <author>Brandon Dong</author>
     <guid>http://localhost:1313/first_post/</guid>
-    <description><![CDATA[<h6 id="hello-is-this-thing-on">Hello is this thing on?</h6>
-<h1 id="who-am-i">Who am I?</h1>
-<p>My name is Brandon Dong!</p>
-<p>So far this is my first post.</p>
-<p>I have started work on this website, its made with Hugo.
-Thoughout this week, I spent my time making a website and making a guide for Hugo.
-I had lots of help from the upperclassmen as they are the few people who know how to use Hugo.
-Located underneath this paragraph is a guide made to help you use hugo.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="http://localhost:1313/img/Week-One/Hugo.png" referrerpolicy="no-referrer">
+            </div><p>Welcome to my first post!</p>]]></description>
 </item>
 </channel>
 </rss>

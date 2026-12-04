@@ -2,15 +2,19 @@
 date = '2026-11-30T14:10:04-05:00'
 draft = false
 title = 'First Post!!! (Including a guide for Hugo!)'
+featuredImage = "/img/Week-One/Hugo.png"
+featuredImagePreview = "/img/Week-One/Hugo.png"
 +++
-###### Hello is this thing on?
+Welcome to my first post!
 
-# Who am I?
+<!--more-->
 
-My name is Brandon Dong!
+## Who am I?
 
-So far this is my first post.
- 
+My name is Brandon Dong! So far this is my first post.
+ This week we have been introduced to the light box project. This will most likely take up most of december to finish. 
+ My plan during this lightbox project is to make a lightbox that is simple but does some *neat* tricks.
+
 I have started work on this website, its made with Hugo.
 Thoughout this week, I spent my time making a website and making a guide for Hugo.
 I had lots of help from the upperclassmen as they are the few people who know how to use Hugo.
@@ -144,5 +148,5 @@ If done correctly, your website should be working and have it's own URL.
 
 If you would like to change the URL, Go to the domains tab and click the 3 dots then edit.
 
-CONGRATS!!! You made a hugo website. Here is the link to the example site made with this guide:
+CONGRATS!!! You made a Hugo website. Here is the link to the example site made with this guide:
 [Example Site](https://mvths-hugo-examplesite.vercel.app/)

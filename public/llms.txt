@@ -2,10 +2,11 @@
 
 > This is my cool site
 
+## Posts
+
+- [Sophomore Week 12/7/26 to 12/11/26](http://localhost:1313/weektwo/index.md)
+- [First Post!!! (Including a guide for Hugo!)](http://localhost:1313/first_post/index.md)
+
 ## Resumes
 
 - [Resume](http://localhost:1313/resume/resume/index.md)
-
-## Posts
-
-- [First Post!!! (Including a guide for Hugo!)](http://localhost:1313/first_post/index.md)

@@ -43,3 +43,4 @@ While writing this blog post, I realized I did not have an icon or anything to p
 ![Icon](/img/Week-Two/Icon.png)
 ![Use Lotus](/img/Week-Two/UseLotus.png)
 
+

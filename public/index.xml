@@ -3,9 +3,20 @@
         <title>Brandon&#39;s Robotics Website</title>
         <link>http://localhost:1313/</link>
         <description>This is my cool site</description>
-        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 13:12:04 -0500</lastBuildDate>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 14:16:28 -0500</lastBuildDate>
             <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>Sophomore Week 12/14/26 to 12/18/26</title>
+    <link>http://localhost:1313/weekthree/</link>
+    <pubDate>Wed, 16 Dec 2026 14:16:28 -0500</pubDate>
+    <author>Brandon Dong</author>
+    <guid>http://localhost:1313/weekthree/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="http://localhost:1313/img/Week-Three/UpdatedBreadBoard.png" referrerpolicy="no-referrer">
+            </div><h2 id="overview">Overview</h2>
+<p>During this week, I was able to do quite a lot to my lightbox project. There were many ups and downs during this process that made me question how to fix my board and learning moments. Overall I was able to make quick progress to finishing my breadboard version of my lightbox. This blog post has been split into four parts for easy reading. Down below you will learn about the process of my PCB Design, Colors and lights, Minor Updates to the Hugo Guide, and my sidequest.</p>]]></description>
+</item>
+<item>
     <title>Sophomore Week 12/7/26 to 12/11/26</title>
     <link>http://localhost:1313/weektwo/</link>
     <pubDate>Thu, 10 Dec 2026 13:12:04 -0500</pubDate>
@@ -18,7 +29,7 @@
 I have broken down this week into four paragraphs for everyone to read. Overall, During this week I have made slow but steady progress in my project. In this week I have worked on challenges such as Modeling, Coding, and hardware problems. I hope you enjoy all the information I have left in this blog post.</p>]]></description>
 </item>
 <item>
-    <title>First Post!!! (Including a guide for Hugo!)</title>
+    <title>Hugo Guide and Sophomore Start</title>
     <link>http://localhost:1313/first_post/</link>
     <pubDate>Mon, 30 Nov 2026 14:10:04 -0500</pubDate>
     <author>Brandon Dong</author>

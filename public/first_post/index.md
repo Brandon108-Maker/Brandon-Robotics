@@ -1,4 +1,4 @@
-# First Post!!! (Including a guide for Hugo!)
+# Hugo Guide and Sophomore Start
 
 Welcome to my first post!
 
@@ -86,7 +86,17 @@ Now, open up the WeekOne.md file, if done correctly it should look like this:
 
 **VERY IMPORTANT, PLEASE MAKE SURE THAT "draft = false" IN ORDER FOR YOUR POST TO SHOW UP**
 
-## Markdown Language
+
+
+
+
+
+
+
+
+
+
+## Markdown Language with HTML 
 
 Your posts uses a language called Markdown.
 
@@ -94,6 +104,22 @@ Markdown is a fairly simple langauge to use.
 
 Here's a cheat sheet:
 [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+
+If wanted, HTML code also works in these blog post files, This can be very helpful to people who have large images that may take up too much of their post.
+
+An example line of HTMl allows for an image to be resized by pixels.
+
+```text
+<img src="/img/foldername/Example.png" alt="Example" width="x" height="y">
+```
+
+
+
+
+
+
+
+
 
 ## Writing in your first post
 
@@ -108,6 +134,27 @@ Here's an example post:
 
 ![PostFile](/img/Week-One/ExampleCode.png)
 ![PostFile](/img/Week-One/ExampleTextWeb.png)
+
+## Photos in posts
+
+As shown in the rubric, **to get full score, you must include at least five images**. To insert images, you must create a new folder in the static folder called img. After, to keep it neat, make a folder for your blog post, personally I like to number my weeks. **IMPORTANT! DO NOT ADD SPACES IN YOUR FOLDER NAME, IT WILL NOT WORK.** Your filetree should match somewhat like this.
+```text
+SiteName/
+├─ static/
+│  ├─ img/
+│  │  ├─ Week-Number/
+│  │  │  ├─ Code.png
+```
+Now, after putting your image into the folder. You can reference the photo by either using HTML or markdown.
+Examples are under, please note that the top is Markdown and the bottom is HTML.
+```text
+![Example](/img/Week-Number/ExampleCode.png)
+<img src="/img/Week-Number/Example.png" alt="Example" width="x" height="y">
+```
+ The alt text for markdown is the box [].
+
+
+
 
 ## Bringing your site online (Vercel)
 

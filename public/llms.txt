@@ -4,8 +4,9 @@
 
 ## Posts
 
+- [Sophomore Week 12/14/26 to 12/18/26](http://localhost:1313/weekthree/index.md)
 - [Sophomore Week 12/7/26 to 12/11/26](http://localhost:1313/weektwo/index.md)
-- [First Post!!! (Including a guide for Hugo!)](http://localhost:1313/first_post/index.md)
+- [Hugo Guide and Sophomore Start](http://localhost:1313/first_post/index.md)
 
 ## Resumes
 

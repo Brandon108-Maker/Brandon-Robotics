@@ -19,7 +19,7 @@ Located underneath this paragraph is a guide made to help you use hugo.
 
 
 
-## Getting Started with Hugo
+## Getting Started with Hugo (Windows)
 
 Here's the link to get started with Hugo! [Hugo Download](https://gohugo.io/getting-started/quick-start/)
 
@@ -52,6 +52,18 @@ You should see a program called Visual Studio Code open. If done correctly, this
 ![VsCode](/img/Week-One/VsCode.png)
 
 Afterwards, open the terminal of your VSCode by clicking the Terminal button above or using the shortcut **Ctrl + `**
+
+
+
+
+## Getting Started with Hugo (Mac/Linux)
+
+**THIS IS A GUIDE FOR MAC AND LINUX, IF YOU ARE LOOKING FOR WHATS AFTER INSTALLING GO TO THEMES WITH HUGO**
+
+To get started, Open up the terminal on your 
+
+(TO BE FINISHED)
+
 ## Themes with Hugo!
 There are many themes to choose from! Here's a screenshot.
  ![test](/img/Week-One/HugoThemes.png)

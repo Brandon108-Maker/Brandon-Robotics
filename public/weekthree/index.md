@@ -27,7 +27,7 @@ Coding progress this week was very interesting. When I was coding the Daisy Bell
 <img src="/img/Week-Three/ProjectBreadBoardErrors.png" alt="Error" width="800" height="600">
 
 
-So some updates had to be added to my code in order to have it play on a reasonable digital pin. In my updated code I ended up using pin 9. Next, I added the NeoPixel light bar in order to simulate the actual lightstrip that I will use in my actual light box project. I wanted each LED to show a different color, and as my logo resembles a lotus, I ended up using the colors pink, green, and yellow. Down below is my updated breadboard and updated code.
+So some updates had to be added to my code in order to have it play on a reasonable digital pin. In my updated code I ended up using pin 9. Next, I added the NeoPixel light bar in order to simulate the actual lightstrip that I will use in my actual light box project. I wanted each LED to show a different color, and as my logo resembles a lotus, I ended up using the colors pink, green, and yellow. Down below is my updated breadboard and updated code. As you can tell, I have moved the short wire to a new part of my breadboard as it's an actual digital pin.
 <img src="/img/Week-Three/UpdatedBreadBoard.png" alt="Library" width="800" height="600">
 <img src="/img/Week-Three/CodeUpdate.png" alt="Library" width="500" height="500">
 

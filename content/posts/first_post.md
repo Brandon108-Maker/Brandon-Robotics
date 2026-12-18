@@ -209,3 +209,7 @@ If you would like to change the URL, Go to the domains tab and click the 3 dots 
 
 CONGRATS!!! You made a Hugo website. Here is the link to the example site made with this guide:
 [Example Site](https://mvths-hugo-examplesite.vercel.app/)
+
+## Editing your site from home
+
+First, Pull your repo from git

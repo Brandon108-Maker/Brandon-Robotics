@@ -65,7 +65,7 @@ Afterwards, open the terminal of your VSCode by clicking the Terminal button abo
 
 **THIS IS A GUIDE FOR MAC AND LINUX, IF YOU ARE LOOKING FOR WHATS AFTER INSTALLING GO TO THEMES WITH HUGO**
 
-To get started, Open up the terminal on your 
+To get started, Open up the terminal on your OS of choice,
 
 (TO BE FINISHED)
 
@@ -212,4 +212,4 @@ CONGRATS!!! You made a Hugo website. Here is the link to the example site made w
 
 ## Editing your site from home
 
-First, Pull your repo from git
+There are two ways of doing this, either pulling your repository (Highly Recommended) or editing straight off of GitHub.

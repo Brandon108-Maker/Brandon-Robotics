@@ -213,3 +213,9 @@ CONGRATS!!! You made a Hugo website. Here is the link to the example site made w
 ## Editing your site from home
 
 There are two ways of doing this, either pulling your repository (Highly Recommended) or editing straight off of GitHub.
+
+# Pulling your REPO
+
+# Using GitHub
+It's as simple as finding your post file and editing it using the GitHub editor.
+**DO NOT FORGET TO PULL FROM YOUR REPO AFTER USING THIS OR ELSE YOUR WEBSITE WILL BE DE-SYNCED.**

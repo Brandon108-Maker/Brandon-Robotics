@@ -207,4 +207,4 @@ CONGRATS!!! You made a Hugo website. Here is the link to the example site made w
 
 ## Editing your site from home
 
-There are two ways of doing this,
+There are two ways of doing this, either pulling your repository (Highly Recommended) or editing straight off of GitHub.
